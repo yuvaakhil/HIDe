@@ -16,6 +16,10 @@ The interface has three layouts, chosen by how many hands the camera sees:
 
 Buttons can be selected by mouse, by pinch (thumb + index), or by dwell (hold the cursor over a button for 0.8 s; a progress ring fills while you wait).
 
+| 0 hands — minimal | 1 hand — near palette | 2 hands — full workspace |
+|---|---|---|
+| ![0 hands](docs/screens/0hands.png) | ![1 hand](docs/screens/1hand.png) | ![2 hands](docs/screens/2hands.png) |
+
 **Two research ideas (active in the `smart` condition):**
 
 1. **Hand-role estimation** (`roles.py`): the hand whose motion correlates with the mouse cursor is classified as the *mouse hand*; the other is the *free hand*. The near-hand palette docks beside the free hand; the full workspace mirrors so tools are on the free hand's side. Gestures use the free hand only.
