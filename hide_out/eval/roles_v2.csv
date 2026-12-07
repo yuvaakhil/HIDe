@@ -1,0 +1,9 @@
+noise_px,accuracy,pct_trials_decided,time_to_first_ms,flip_rate_per_min,config
+0,0.8527,0.95,267.5,22.22,baseline
+10,0.835,0.95,300.9,31.04,baseline
+20,0.7939,0.95,318.9,58.1,baseline
+40,0.6564,0.938,457.3,134.43,baseline
+0,0.875,0.988,294.1,22.78,window=1.5
+10,0.8573,1.0,356.2,29.05,window=1.5
+20,0.8144,0.988,353.2,46.99,window=1.5
+40,0.6766,1.0,577.9,108.8,window=1.5

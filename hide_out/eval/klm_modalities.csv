@@ -1,0 +1,8 @@
+task,static,manual,adaptive,smart,voice_ptt,voice_open,gesture,dwell,voice_ptt_ops,voice_open_ops,gesture_ops,dwell_ops
+Pick coral colour,2.063,2.483,1.721,1.721,1.406,0.846,0.4,2.321,K_KEY(0.28) + U(0.80) + recog(0.046) + K_KEY(0.28),U(0.80) + recog(0.046),G(0.40),delay(0.220) + M(0.961) + P(0.340) + dwell(0.8)
+Paint a stroke,2.129,2.549,2.109,2.109,,,,,n/a,n/a,n/a,n/a
+Set size >= 30,3.811,4.231,2.6,2.6,,,,4.4,n/a,n/a,n/a,delay(0.220) + M(0.961) + 3*(P(0.273) + dwell(0.8))
+Choose eraser,2.082,2.502,1.587,1.587,1.406,0.846,0.4,2.187,K_KEY(0.28) + U(0.80) + recog(0.046) + K_KEY(0.28),U(0.80) + recog(0.046),G(0.40),delay(0.220) + M(0.961) + P(0.206) + dwell(0.8)
+Choose ellipse tool,2.059,2.479,2.499,2.499,1.406,0.846,,3.099,K_KEY(0.28) + U(0.80) + recog(0.046) + K_KEY(0.28),U(0.80) + recog(0.046),n/a,delay(0.220) + delay_full(0.220) + M(1.200) + P(0.659) + dwell(0.8)
+Undo,2.084,2.504,1.759,1.759,1.406,0.846,0.75,2.359,K_KEY(0.28) + U(0.80) + recog(0.046) + K_KEY(0.28),U(0.80) + recog(0.046),G(0.40) + swipe_win(0.35),delay(0.220) + M(0.961) + P(0.378) + dwell(0.8)
+TOTAL (simulated),14.228,16.748,12.275,12.275,5.624,3.384,1.55,14.366,sum of 4 applicable tasks,sum of 4 applicable tasks,sum of 3 applicable tasks,sum of 5 applicable tasks

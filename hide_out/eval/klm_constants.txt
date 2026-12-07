@@ -1,0 +1,52 @@
+KLM Operator Constants — HIDe Evaluation
+==========================================
+Source: Card, Moran & Newell (1980), Table 8.1 (unless noted)
+
+KLM_A (Fitts intercept)   = 0.1 s
+KLM_B (Fitts slope)       = 0.15 s/bit
+KLM_K (button click)      = 0.2 s   [B/K operator]
+KLM_H (hand switch/home)  = 0.4 s   [H operator]
+KLM_M_BASE (mental prep)  = 1.2 s   [M operator, unscaled]
+
+Derived parameters:
+  Cursor start            = (640, 343) px (canvas centre)
+  Free-hand position      = (900, 350) px (mid-right of canvas)
+  Button effective width  = 44 px
+  N_full (interactive)    = 26 controls
+  N_near (interactive)    = 13 controls
+  M-scale near            = 0.801
+    (= Hick(N_near)/Hick(N_full) = log2(13+1)/log2(26+1))
+  ENTER_MS delay          = 220 ms
+
+Operator mapping:
+  P (pointing)   = KLM_A + KLM_B * log2(D/W + 1)   [Fitts' law]
+  B (click)      = KLM_K = 0.2 s
+  M (mental)     = KLM_M_BASE * Hick_scale
+  H (hand)       = KLM_H = 0.4 s
+  delay          = fixed overhead (layout appear / keyboard toggle)
+  dwell          = 0.0 s (not modelled; standard P+B assumed)
+
+--- Modality extension constants (analyze_klm_modalities.py) ---
+
+K_KEY  = 0.28 s   keyboard keystroke; Card Moran Newell 1980, avg typist
+K_CLICK_FULL = 0.20 s   full mouse click (press+release); existing analysis
+B_PRESS = 0.1 s   mouse button press only; Card Moran Newell 1980
+M_NEW  = 1.35 s   mental preparation; Card Moran Newell 1980
+  (existing analysis uses M_BASE=1.2 s; dwell condition inherits 1.2 s)
+H      = 0.4 s   hand switch/home; Card Moran Newell 1980
+U      = 0.8 s   one-word utterance; ASSUMPTION
+  sensitivity sweep: U in [0.4, 0.6, 0.8, 1.0, 1.2] s
+recog  = 0.046 s   recogniser latency; measured, synthetic speech simulation
+G      = 0.4 s   gesture formation; ASSUMPTION
+  sensitivity sweep: G in [0.2, 0.4, 0.6] s
+dwell  = 0.8 s   dwell threshold; read from config.py (C.DWELL_S=0.8)
+GESTURE_COOLDOWN  = 0.8 s   read from GestureTracker.COOLDOWN in gestures.py
+GESTURE_SWIPE_WIN = 0.35 s   read from GestureTracker.SWIPE_WIN in gestures.py
+
+Task applicability:
+  voice_ptt / voice_open : pick_coral, choose_eraser, choose_ellipse, undo
+  gesture                : pick_coral (fist=next colour, NOT guaranteed coral),
+                           choose_eraser (peace), undo (swipe_left)
+                           choose_ellipse has no gesture -> n/a
+  dwell                  : all pointing tasks except paint_stroke (needs drag)
+  paint_stroke, set_size : n/a for voice and gesture

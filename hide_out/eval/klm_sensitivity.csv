@@ -1,0 +1,12 @@
+task,modality,U=0.4,U=0.6,U=0.8,U=1.0,U=1.2,breakeven_vs_static,breakeven_vs_smart,static_t,smart_t
+Pick coral colour,voice_ptt,1.006,1.206,1.406,1.606,1.806,1.457,1.115,2.063,1.721
+Pick coral colour,voice_open,0.446,0.646,0.846,1.046,1.246,2.017,1.675,2.063,1.721
+Pick coral colour,gesture,,,,,,2.063,1.721,2.063,1.721
+Choose eraser,voice_ptt,1.006,1.206,1.406,1.606,1.806,1.476,0.981,2.082,1.587
+Choose eraser,voice_open,0.446,0.646,0.846,1.046,1.246,2.036,1.541,2.082,1.587
+Choose eraser,gesture,,,,,,2.082,1.587,2.082,1.587
+Choose ellipse tool,voice_ptt,1.006,1.206,1.406,1.606,1.806,1.453,1.893,2.059,2.499
+Choose ellipse tool,voice_open,0.446,0.646,0.846,1.046,1.246,2.013,2.453,2.059,2.499
+Undo,voice_ptt,1.006,1.206,1.406,1.606,1.806,1.478,1.153,2.084,1.759
+Undo,voice_open,0.446,0.646,0.846,1.046,1.246,2.038,1.713,2.084,1.759
+Undo,gesture,,,,,,1.734,1.409,2.084,1.759

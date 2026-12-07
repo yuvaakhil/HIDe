@@ -1,0 +1,2 @@
+source,n_frames,duration_s,fps_measured,step_mean_ms,step_median_ms,step_p95_ms,step_max_ms
+simulator  (no real camera),135600,30,4520.0,0.221,0.214,0.267,7.399

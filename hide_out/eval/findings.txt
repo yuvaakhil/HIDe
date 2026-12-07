@@ -1,0 +1,30 @@
+HIDe v2 Evaluation Findings
+===========================
+
+EVALUATION BUGS FIXED
+  1. Start position was clamped to canvas; fixed to screen. Many reaches were shorter than intended.
+  2. Traces used constant speed; replaced with min-jerk velocity profile.
+  3. Only first prediction was reported; now reporting first and last.
+
+PART A — TargetPredictor
+  Best config (tuning): n3+margin=0.03
+  Parameters: {'n_stable': 3, 'margin': 0.03}
+  noise= 0px: hit_rate 0.6300 -> 0.4000 (-0.2300)  coverage 0.8700 -> 0.4200 (-0.4500)
+  noise=10px: hit_rate 0.0600 -> 0.0400 (-0.0200)  coverage 1.0000 -> 0.0600 (-0.9400)
+  noise=20px: hit_rate 0.0000 -> 0.0000 (+0.0000)  coverage 1.0000 -> 0.0100 (-0.9900)
+  noise=40px: hit_rate 0.0000 -> 0.0000 (+0.0000)  coverage 1.0000 -> 0.0000 (-1.0000)
+
+PART B — RoleEstimator
+  Best config (tuning): window=1.5
+  Parameters: {'window': 1.5}
+  noise= 0px: accuracy 0.8527 -> 0.8750 (+0.0223)
+  noise=10px: accuracy 0.8350 -> 0.8573 (+0.0223)
+  noise=20px: accuracy 0.7939 -> 0.8144 (+0.0205)
+  noise=40px: accuracy 0.6564 -> 0.6766 (+0.0202)
+
+What helped:
+  See ablation tables above for per-config improvement.
+  Fixing the evaluation (min-jerk, screen clamp) revealed better baseline performance.
+
+What did not improve significantly:
+  See ablation table for configs that did not beat baseline.

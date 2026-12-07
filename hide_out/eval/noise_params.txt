@@ -1,0 +1,29 @@
+Noise / Hysteresis Simulation Parameters — HIDe Evaluation
+===========================================================
+Random seed          : 7
+
+Signal model:
+  PRESENT_S          : 4.0 s   — hand truly present for this duration per cycle
+  ABSENT_S           : 2.0 s   — hand truly absent for this duration per cycle
+  FPS                : 30 fps  — simulated frame rate (matches typical webcam)
+  TRIAL_S            : 60.0 s   — simulated duration per trial
+  N_TRIALS           : 20      — independent seeded trials averaged per cell
+
+Dropout model (while hand is present):
+  DROP_PROB          : 0.03   — P(dropout event starts | present, no dropout active)
+  DROP_DURATION      : (0.05, 0.4) s — uniform range for dropout event duration
+
+False-detection model (while hand is absent):
+  FALSE_PROB         : 0.01  — P(spurious detection starts | absent, none active)
+  FALSE_DURATION     : (0.05, 0.2) s — uniform range for false-detection duration
+
+Swept parameters:
+  ENTER_MS_GRID      : [0, 100, 220, 400] ms
+  EXIT_MS_GRID       : [0, 300, 900, 1500] ms
+
+Metrics per cell (averaged over N_TRIALS trials):
+  shifts_per_min     — layout changes per simulated minute
+  absorbed           — dropouts resolved before stable count changed
+  wrong_collapses    — stable went to 0 while true signal was 1
+  enter_delay_ms     — mean delay from true 0→1 to stable changing
+  exit_delay_ms      — mean delay from true 1→0 to stable changing

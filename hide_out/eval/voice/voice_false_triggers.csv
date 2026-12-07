@@ -1,0 +1,9 @@
+phrase_type,snr,n_clips,false_trigger_rate
+non_command,clean,45,0.0
+non_command,20dB,45,0.0
+non_command,10dB,45,0.0
+non_command,5dB,45,0.0
+silence,clean,2,0.0
+silence,20dB,2,0.0
+silence,10dB,2,0.0
+silence,5dB,2,0.0
