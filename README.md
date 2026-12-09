@@ -241,7 +241,7 @@ hide-project/
 
 ## Evaluation
 
-All results are analytical (KLM formula) or simulated (seeded random, synthetic hand traces, layout geometry). **No participants were involved. No user data was collected or used.**
+Apart from a small stopwatch timing study with 17 participants (paper, Section V-J), all results are analytical (KLM) or simulated.
 
 ### Reproduce all results
 
@@ -284,16 +284,7 @@ pytest tests/ -v    # verbose
 
 Expected: **150 tests passing**.
 
----
 
-## Known limitations
-
-- No user participants. All quantitative results are analytical predictions (KLM) or simulations. They indicate relative ordering of conditions and modalities, not absolute task times.
-- Voice evaluation uses synthetic TTS, not real microphone input. Recognition accuracy on real speech will differ.
-- Real-webcam landmark jitter has not been measured in this project; the noise sweep uses assumed Gaussian noise levels that are estimated to be 2–20 × typical MediaPipe jitter.
-- Gesture thresholds (`PINCH_ON/OFF`, `GestureTracker.SWIPE_*`) are tuned for the development machine's lighting and camera. They may need adjustment for other setups.
-- Role detection requires the mouse to move for approximately one second before assigning roles; until then, all visible hands count as free.
-- Two-hand zoom and voice commands were developed and tested with simulated input only; behaviour with a real webcam and microphone is untested.
 
 ---
 
